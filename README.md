@@ -1,16 +1,28 @@
-## Hi there 👋
+# Hi, I'm Vaishnavi Shinde
 
-<!--
-**vaishnavi-496/vaishnavi-496** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### BCA Student | Aspiring Data Analyst
 
-Here are some ideas to get you started:
+I'm a BCA student interested in Data Analytics and learning new technologies.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### About Me
+- Currently pursuing BCA.
+- Interested in Data Analytics and Data Science.
+- Learning Python, SQL, Excel and Power BI.
+- Working on academic projects.
+
+### Technical Skills
+- Python
+- SQL
+- MySQL
+- Microsoft Excel
+- Power BI
+- Pandas
+- NumPy
+- HTML & CSS
+- Flask
+
+### Projects
+- Care Point Healthcare Clinic Management System
+
+### Connect With Me
+- LinkedIn: https://www.linkedin.com/in/vaishnavi-shinde-30a308456/
